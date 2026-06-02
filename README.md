@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Logan Ravinuthala</h1>
 <h3 align="center">An Honors Computer Engineering and Computer Science student at Northeastern University. An aspiring Engineer hoping to learn more about AI Engineering, Software Engineering, and Data Engineering</h3>
 
-- 🔭 I’m currently working on [Inside Athletics](https://github.com/GenerateNU/inside-athletics.git)
+- 🔭 I’m currently working on [LoopPrep]([https://github.com/GenerateNU/inside-athletics.git](https://github.com/loganravin4/LoopPrep.git))
 
-- 🌱 I’m currently learning **Springboot & Machine Learning Techniques**
+- 🌱 I’m currently learning **Springboot & AI Engineering Techniques**
 
 - 🤝 I’m looking for help with [Premalytics](https://github.com/loganravin4/Premalytics.git)
 
