@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Logan Ravinuthala</h1>
 <h3 align="center">An Honors Computer Engineering and Computer Science student at Northeastern University. An aspiring Engineer hoping to learn more about AI Engineering, Software Engineering, and Data Engineering</h3>
 
-- 🔭 I’m currently working on [LoopPrep]([https://github.com/GenerateNU/inside-athletics.git](https://github.com/loganravin4/LoopPrep.git))
+- 🔭 I’m currently working on [ASL Gloves]([https://github.com/byteforcebuilds/ASL_Gloves_RV1]) & [Crate Digger]([https://github.com/loganravin4/crate-digger.git])
 
 - 🌱 I’m currently learning **Springboot & AI Engineering Techniques**
 
